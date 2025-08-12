@@ -3,7 +3,7 @@
 This is my personal portfolio website, built with **HTML**, **CSS**, and **JavaScript** to showcase my skills, projects, achievements, and contact information.  
 The site is hosted on **GitHub Pages**.
 
-🔗 **Live Demo**: [https://KuruvaVinay55.github.io/Portfolio/](https://KuruvaVinay55.github.io/Portfolio/)
+
 
 ---
 
